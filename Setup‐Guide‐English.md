@@ -28,3 +28,10 @@ Go to your chat and type:
 `!tr Hello World`
 
 If the bot replies, you are good to go!
+
+### Configuration Note
+You may change top objects in the config JSON (`translation_config.json`). 
+
+* If your stream uses a language other than English, you may set `DefaultBotPersona` in `DefaultSettings` to a different language code (ex: `pt-normal`).
+
+* Right below it you will find `ApiLimits` where you can adjust the limits to your liking. 
