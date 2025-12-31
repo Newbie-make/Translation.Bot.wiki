@@ -8,7 +8,7 @@ This is the documentation for Translation.Bot, an AI translator for Streamer.Bot
 
 Please select your preferred language to get started:
 
-*   **[Setup Guide (English)](Setup-Guide-English)**
+*   **[Setup Guide (English)](Setup‐Guide‐English)**
 *   **[Guia de Instalação (Português)](Setup-Guide-Portuguese)**
 *   **[Guía de Instalación (Español)](Setup-Guide-Spanish)**
 
